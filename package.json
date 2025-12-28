@@ -1,0 +1,7 @@
+{
+  "name": "booking-mvp",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix api start"
+  }
+}
